@@ -1,0 +1,79 @@
+#root {
+  /* Removed max-width and margin: 0 auto to allow the app to be full-screen */
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+}
+
+/* --- SIDEBAR LAYOUT --- */
+
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 70px; /* Adjust based on your design */
+  height: 100vh;
+  background-color: #1a1a1a; /* Dark background from your screenshot */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 0;
+  gap: 8px; /* Standardizes the space between all tools */
+  border-right: 1px solid #333;
+  z-index: 1000;
+}
+
+/* Base style for every button container/component */
+.sidebar-tool {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-radius: 8px;
+}
+
+.sidebar-tool:hover {
+  background-color: #333;
+}
+
+/* This pushes the Export button and everything after it to the bottom */
+.export-btn {
+  margin-top: auto; 
+}
+
+/* --- LOGO & ANIMATIONS (Keep these if you're using them) --- */
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
